@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Visitor Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="registration-card">
+
+    <h2>Visitor Management System</h2>
+    <p style="text-align:center;margin-bottom:20px;">
+        Register Visitor Details
+    </p>
+
+    <form id="visitorForm">
+
+        <input
+                type="text"
+                id="visitorName"
+                placeholder="Visitor Name"
+                required>
+
+        <input
+                type="text"
+                id="phone"
+                placeholder="Phone Number"
+                required>
+
+        <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required>
+
+        <input
+                type="text"
+                id="purpose"
+                placeholder="Purpose of Visit"
+                required>
+
+        <input
+                type="text"
+                id="personToMeet"
+                placeholder="Person To Meet"
+                required>
+
+        <input
+                type="date"
+                id="visitDate"
+                required>
+
+        <input
+                type="time"
+                id="checkInTime"
+                required>
+
+        <button type="submit">
+            Register Visitor
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="login.html">
+        Admin Login
+    </a>
+
+</div>
+
+<script src="register.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Admin Dashboard</h2>
+
+    <button class="logout-btn" onclick="logout()">
+        Logout
+    </button>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Visitors</h3>
+            <h1 id="totalVisitors">0</h1>
+        </div>
+
+        <div class="card">
+            <h3>Checked In</h3>
+            <h1 id="checkedInCount">0</h1>
+        </div>
+
+        <div class="card">
+            <h3>Checked Out</h3>
+            <h1 id="checkedOutCount">0</h1>
+        </div>
+
+    </div>
+
+    <input
+            type="text"
+            id="searchBox"
+            placeholder="Search Visitor"
+            onkeyup="searchVisitor()">
+
+    <table>
+
+        <thead>
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+
+        </thead>
+
+        <tbody id="visitorTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
